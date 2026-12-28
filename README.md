@@ -6,7 +6,8 @@
 
 A deterministic bidding strategy for the BotArena sealed-bid delivery duel,
 entered in the make.fun bounty
-https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3
+[Write a deterministic BotArena bidding strategy](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+on [make.fun](https://make.fun).
 
 ## How it chooses a bid
 
